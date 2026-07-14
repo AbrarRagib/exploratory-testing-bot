@@ -1,0 +1,3 @@
+# Runs entirely on the Python standard library — no dependencies required.
+anthropic>=0.40.0   # optional: only to have the real model suggest adversarial inputs
+pytest>=7.0
